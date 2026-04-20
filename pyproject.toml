@@ -1,0 +1,23 @@
+[tool.ruff]
+line-length = 130
+src = ["base_project"]  # todo
+
+[tool.ruff.lint]
+select = ["I", "F"]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+docstring-code-format = true
+skip-magic-trailing-comma = false
+
+[tool.mypy]
+mypy_path = [".", "src", "base_project/src"]  # todo
+python_version = 3.11
+exclude = "other/"
+explicit_package_bases = true
+check_untyped_defs = true
+disallow_untyped_defs = true
